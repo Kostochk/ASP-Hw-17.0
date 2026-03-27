@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASP Hw 17.0", "ASP Hw 17.0\ASP Hw 17.0.csproj", "{7E8CBFDF-7EFE-4B9F-8BDB-8D9BEB18A1C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoteAPI.Tests", "NoteAPI.Tests\NoteAPI.Tests.csproj", "{C9591ED0-38F9-4F31-ADE6-2FCD882A5429}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E8CBFDF-7EFE-4B9F-8BDB-8D9BEB18A1C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E8CBFDF-7EFE-4B9F-8BDB-8D9BEB18A1C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E8CBFDF-7EFE-4B9F-8BDB-8D9BEB18A1C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E8CBFDF-7EFE-4B9F-8BDB-8D9BEB18A1C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9591ED0-38F9-4F31-ADE6-2FCD882A5429}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9591ED0-38F9-4F31-ADE6-2FCD882A5429}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9591ED0-38F9-4F31-ADE6-2FCD882A5429}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9591ED0-38F9-4F31-ADE6-2FCD882A5429}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
